@@ -1,0 +1,42 @@
+[
+  {
+    "id": "35db2a15-6d8d-4a8d-89c3-6719c23340b5",
+    "name": "Center Of The Universe",
+    "logoUrl": "/media/cf09fc-1764830554838-centeroftheuniverse.png",
+    "websiteUrl": "https://centeroftheuniverse.online/",
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-03T06:46:14.810Z",
+    "updatedAt": "2025-12-04T06:43:01.824Z"
+  },
+  {
+    "id": "c6c65e36-04a3-4989-a59f-cb8aaf94a708",
+    "name": "Social Book",
+    "logoUrl": "/media/c71315-1762991460950-social-book.png",
+    "websiteUrl": "https://herpower.ai",
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-06T02:07:00.570Z",
+    "updatedAt": "2025-11-12T23:54:45.751Z"
+  },
+  {
+    "id": "be6eff76-173c-4573-99a3-353ec561423c",
+    "name": "Fenz",
+    "logoUrl": "/media/69425d-1762991441991-fenz.png",
+    "websiteUrl": "https://herpower.ai",
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-06T02:07:45.767Z",
+    "updatedAt": "2025-11-12T23:55:08.342Z"
+  },
+  {
+    "id": "5986d63d-bc76-4eec-93d6-689c295bb20e",
+    "name": "Mlion",
+    "logoUrl": "/media/142c1d-1762991450352-mlion.png",
+    "websiteUrl": "https://herpower.ai",
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-06T02:08:23.625Z",
+    "updatedAt": "2025-11-12T23:55:28.460Z"
+  }
+]

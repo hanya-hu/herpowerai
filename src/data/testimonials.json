@@ -1,0 +1,35 @@
+[
+  {
+    "id": "548cd137-fae5-4ccb-b214-53020d8c3b21",
+    "customerName": "Tao Sun, Executive Producer",
+    "testimonial": "I believe I’m one of the earliest beneficiaries of HerPower AI. When I first saw how you used AI to rapidly turn ideas into real projects, I was still only using ChatGPT. By observing and learning from your actual workflows — and later through the real production needs of Silicon Valley Twelfth Night — I gradually began using various AI tools. It truly opened the door to a whole new world. Now I feel like there’s nothing I can’t do.",
+    "rating": 5,
+    "photo": "",
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-03T06:03:43.348Z",
+    "updatedAt": "2025-11-20T06:58:04.400Z"
+  },
+  {
+    "id": "4d5da4f8-94b7-4c00-9914-479285bb8a53",
+    "customerName": "Jessie Lin",
+    "testimonial": "HerPower AI lit a spark I didn’t know I was missing. Suddenly AI wasn’t scary — it was a superpower. In just weeks, I went from dabbling to actually building things. This community doesn’t just teach you tools; it reminds you what you’re capable of.",
+    "rating": 5,
+    "photo": "",
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-03T00:09:43.129Z",
+    "updatedAt": "2025-12-02T07:52:18.497Z"
+  },
+  {
+    "id": "ef437607-1a7d-4673-ada8-59c4fb166f00",
+    "customerName": "Jane S.",
+    "testimonial": "HerPower AI gave me an edge. I’m not just learning tools — I’m learning how to use AI to grow my business, validate ideas, and automate the busywork. The insights I gained here saved me money, sharpened my strategy, and opened opportunities I couldn’t see before.",
+    "rating": 5,
+    "photo": "",
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-03T00:05:24.544Z",
+    "updatedAt": "2025-12-02T07:53:58.360Z"
+  }
+]

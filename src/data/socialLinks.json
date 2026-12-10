@@ -1,0 +1,52 @@
+[
+  {
+    "id": "c9ee3864-0db3-44c9-a314-df14363e7e87",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/@herpowerai",
+    "icon": "youtube",
+    "order": 5,
+    "status": "active",
+    "createdAt": "2025-11-15T23:27:59.002Z",
+    "updatedAt": "2025-11-15T23:27:59.002Z"
+  },
+  {
+    "id": "7906fc74-878b-4268-bf40-3af51f7db9e7",
+    "platform": "TikTok",
+    "url": "https://www.tiktok.com/@herpowerai",
+    "icon": "tiktok",
+    "order": 6,
+    "status": "active",
+    "createdAt": "2025-11-16T00:25:18.947Z",
+    "updatedAt": "2025-11-16T00:25:18.947Z"
+  },
+  {
+    "id": "10e6d41a-b772-49fa-bbdb-f9db8ea227b4",
+    "platform": "Instagram",
+    "url": "https://instagram.com/herpowerai",
+    "icon": "instagram",
+    "order": 6,
+    "status": "active",
+    "createdAt": "2025-11-16T00:26:24.806Z",
+    "updatedAt": "2025-11-16T00:26:24.806Z"
+  },
+  {
+    "id": "cfb5f15d-4be6-4147-af3c-ac9a10b39a59",
+    "platform": "X.com",
+    "url": "https://x.com/herpowerai",
+    "icon": "x",
+    "order": 7,
+    "status": "active",
+    "createdAt": "2025-11-16T00:25:44.788Z",
+    "updatedAt": "2025-11-16T00:25:44.788Z"
+  },
+  {
+    "id": "0c7760a7-9430-499d-acb9-bb7d65954d1a",
+    "platform": "Pinterest",
+    "url": "https://pinterest.com/herpowerai",
+    "icon": "pinterest",
+    "order": 7,
+    "status": "active",
+    "createdAt": "2025-11-16T00:26:50.899Z",
+    "updatedAt": "2025-11-16T00:26:50.899Z"
+  }
+]

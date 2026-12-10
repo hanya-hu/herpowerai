@@ -1,0 +1,22 @@
+[
+  {
+    "id": "5703883c-8bcb-429b-a338-86ede535ef1b",
+    "location": "Silicon Valley",
+    "phone": "1-408-480-8602",
+    "email": "info@herpower.ai",
+    "order": 1,
+    "status": "active",
+    "createdAt": "2025-12-02T07:34:09.951Z",
+    "updatedAt": "2025-12-02T07:34:09.951Z"
+  },
+  {
+    "id": "0c112855-ecb7-4053-b4fb-c29ee08764df",
+    "location": "Shanghai",
+    "phone": "+86-137-64223917",
+    "email": "shanghai@herpower.ai",
+    "order": 2,
+    "status": "active",
+    "createdAt": "2025-12-02T07:34:46.092Z",
+    "updatedAt": "2025-12-02T07:34:46.092Z"
+  }
+]

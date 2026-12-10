@@ -1,0 +1,153 @@
+[
+  {
+    "id": "b467f3b4-5ed0-499f-873e-0ef808b878f9",
+    "name": "Lucy Chen",
+    "position": "Speaker & Executive Coach",
+    "bio": "Lucy Chen is a speaker and executive coach who helps tech leaders build resilient, high-performing teams. An award-winning author and Gracie honoree, she supports professionals through leadership coaching, storytelling, and publishing guidance, and empowers first-gen voices through her company, Gifted Books.",
+    "photoUrl": "/media/4bd999-1763620296652-Lucy.jpeg",
+    "personalUrl": "https://www.linkedin.com/in/lucy-chen-ucla/",
+    "sections": [
+      "leader"
+    ],
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-20T06:32:09.419Z",
+    "updatedAt": "2025-11-20T06:32:09.419Z"
+  },
+  {
+    "id": "c159dc3b-928f-4c2d-87ca-f4a9e0044900",
+    "name": "Yuying Chen-Wynn",
+    "position": "Golden Instructor",
+    "bio": "",
+    "photoUrl": "/media/0de0d3-1763620621979-Yuying.jpg",
+    "personalUrl": "",
+    "sections": [
+      "instructor"
+    ],
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-20T06:38:30.160Z",
+    "updatedAt": "2025-11-20T06:38:30.160Z"
+  },
+  {
+    "id": "ff1640e7-ecb2-44b7-af40-39e1cdc7ea7a",
+    "name": "Linda Fu",
+    "position": "Tech Advisor, Google AI Director",
+    "bio": "",
+    "photoUrl": "/media/8a3078-1763618839559-Linda_Fu.jpeg",
+    "personalUrl": "https://www.linkedin.com/in/linda-fu/",
+    "sections": [
+      "advisor"
+    ],
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-20T06:08:03.188Z",
+    "updatedAt": "2025-11-20T06:08:47.248Z"
+  },
+  {
+    "id": "4a5c8cb5-4aa7-46c9-a07c-917ae47d41bf",
+    "name": "Q Zhao",
+    "position": "Tech Advisor,  Founder & CEO@2RedBeans",
+    "bio": "",
+    "photoUrl": "/media/8dba0c-1763619088060-Q.jpeg",
+    "personalUrl": "https://www.linkedin.com/in/qinghuazhao/",
+    "sections": [
+      "advisor"
+    ],
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-20T06:11:32.390Z",
+    "updatedAt": "2025-11-20T06:11:32.390Z"
+  },
+  {
+    "id": "998c3138-b275-4382-9bdc-edcc2ad4ad5e",
+    "name": "Yinan Gu",
+    "position": "Executive Coach",
+    "bio": "An executive coach for founders and global leaders, a former startup CEO who has a track record of closing $65M+ in B2B sales, raising funding on Shark Tank China, and building high-performing cross-border teams across the U.S. and Asia.",
+    "photoUrl": "/media/82baa2-1763619827115-yinan.jpg",
+    "personalUrl": "https://www.linkedin.com/in/yinan-gu/",
+    "sections": [
+      "leader"
+    ],
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-20T06:24:11.742Z",
+    "updatedAt": "2025-11-20T06:24:11.742Z"
+  },
+  {
+    "id": "c697f295-9f00-4c78-91dc-8c123b31cfdb",
+    "name": "Joy Zhao",
+    "position": "Financial Advisor, ex CFO",
+    "bio": "",
+    "photoUrl": "/media/ab7543-1763620030643-joy.jpeg",
+    "personalUrl": "https://www.linkedin.com/in/joy-zhao-a5b1021/",
+    "sections": [
+      "advisor"
+    ],
+    "order": 0,
+    "status": "active",
+    "createdAt": "2025-11-20T06:27:34.872Z",
+    "updatedAt": "2025-11-20T06:27:34.872Z"
+  },
+  {
+    "id": "78d371c5-c501-45fc-bd63-a7c10e6c0721",
+    "name": "Hanya Hu",
+    "position": "Founder & CEO",
+    "bio": "An entrepreneur, investor, and author focused on AI innovation. Ex-COO, GPTDAO Fellow, and Adjunct Professor at CSTU, she builds mission-driven solutions and writes on intelligent equity and AI–human futures.",
+    "photoUrl": "/media/900759-1762236823685-hanyahu-profile.jpg",
+    "personalUrl": "https://hanyahu.com",
+    "sections": [
+      "team",
+      "instructor"
+    ],
+    "order": 1,
+    "status": "active",
+    "createdAt": "2025-11-04T06:14:05.459Z",
+    "updatedAt": "2025-11-20T06:38:46.767Z"
+  },
+  {
+    "id": "bb50212b-aa16-4d97-b132-5613ea38ecfc",
+    "name": "Vicky Lu",
+    "position": "GM, HerPower China",
+    "bio": "A global strategy leader from Amazon and Tencent, Vicky Lu integrates AI, commerce, and brand ecosystems to empower women-focused innovation—driving HerPower AI China’s growth, partnerships, and national influence.",
+    "photoUrl": "/media/0350b1-1763613605983-vicky.jpeg",
+    "personalUrl": "",
+    "sections": [
+      "team"
+    ],
+    "order": 2,
+    "status": "active",
+    "createdAt": "2025-11-06T01:46:12.238Z",
+    "updatedAt": "2025-11-20T05:13:49.919Z"
+  },
+  {
+    "id": "2b034a6a-788e-41f0-a018-a2b43940cebf",
+    "name": "Vicky Lu",
+    "position": "GM, China Office",
+    "bio": "A global strategy leader from Amazon and Tencent, Vicky Lu integrates AI, commerce, and brand ecosystems to empower women-focused innovation—driving HerPower AI China’s growth, partnerships, and national influence.",
+    "photoUrl": "/media/727a75-1763613957041-vicky.jpeg",
+    "personalUrl": "https://www.linkedin.com/in/vicky-lu-6352a95a/",
+    "sections": [
+      "team"
+    ],
+    "order": 3,
+    "status": "active",
+    "createdAt": "2025-11-15T06:20:28.859Z",
+    "updatedAt": "2025-11-20T04:51:38.764Z"
+  },
+  {
+    "id": "e60c1290-08f4-460d-9240-958d76c58447",
+    "name": "John Liu",
+    "position": "Tech Advisor, Achitect@ASML",
+    "bio": "",
+    "photoUrl": "/media/7d47d0-1763621365664-John.jpg",
+    "personalUrl": "https://www.linkedin.com/in/john-liu-268113/",
+    "sections": [
+      "advisor"
+    ],
+    "order": 10,
+    "status": "active",
+    "createdAt": "2025-11-20T06:49:54.872Z",
+    "updatedAt": "2025-11-20T06:50:46.790Z"
+  }
+]
